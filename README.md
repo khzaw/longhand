@@ -1,11 +1,11 @@
 # Longhand
 
-A Chrome extension that replaces the new tab page with the current time, written out in words. 13:42 reads "thirteen forty-two".
+A Chrome extension that replaces the new tab page with the current time, written out in words. 13:42 reads THIRTEEN FORTY TWO.
 
-- The hour starts each hour heavy and hands its weight to the minutes as they pass.
-- The red dot is the second hand. It crosses the window once a minute.
-- Black on light grey, or the reverse, following the system appearance.
-- Move the pointer to show the twenty-four hour switch. Off gives a twelve-hour clock.
+The words sit on a grid of twelve columns and five rows. Twelve, because the longest numbers are twelve characters. Twelve by five is sixty cells, so the grid is also the second hand: each second lights the next cell, in red, and leaves a brighter dot behind it.
+
+- Black and white, following the system appearance.
+- Move the pointer to switch between 24-hour and 12-hour.
 
 ## Install
 
@@ -20,4 +20,4 @@ There is no build step. Edit the files and open a new tab.
 node --test
 ```
 
-The typeface is [Kalnia](https://github.com/fridamedrano/Kalnia-Typeface), bundled under the SIL Open Font License.
+The typeface is [Barlow](https://github.com/jpt/barlow), bundled under the SIL Open Font License.
