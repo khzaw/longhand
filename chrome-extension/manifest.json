@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Text Clock",
+  "name": "Longhand",
   "version": "0.1.0",
   "description": "The current time, written out in words, on every new tab.",
   "minimum_chrome_version": "111",

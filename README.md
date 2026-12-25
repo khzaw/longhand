@@ -1,4 +1,4 @@
-# Text Clock
+# Longhand
 
 A Chrome extension that replaces the new tab page with the current time, written out in words. 13:42 reads "thirteen forty-two".
 
